@@ -1,0 +1,22 @@
+# MATLAB & Simulink temporary and backup files
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.slx.r20*
+*.mdl.r20*
+*.slx.original
+
+# Simulink build and cache directories
+slprj/
+sfprj/
+codegen/
+*.mex*
+
+# Office temporary lock files (VCRM spreadsheets & reports)
+~$*.xlsx
+~$*.docx
+
+# OS-generated files
+Thumbs.db
+.DS_Store
